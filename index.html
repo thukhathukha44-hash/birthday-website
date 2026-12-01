@@ -1,0 +1,234 @@
+﻿
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Eaint Mon Aung</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;1,400&family=Noto+Sans+Myanmar:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(145deg, #10051f, #32134f, #170923);
+    color: white;
+    font-family: 'Playfair Display', serif;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(#d9aaff 1px, transparent 1px);
+    background-size: 65px 65px, 110px 110px;
+    background-position: 0 0, 30px 40px;
+    opacity: .35;
+    pointer-events: none;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    position: relative;
+}
+
+.intro {
+    font-style: italic;
+    font-size: 22px;
+    color: #f4d9ff;
+    margin-bottom: 15px;
+}
+
+.name {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(48px, 9vw, 85px);
+    color: #e5b5ff;
+    text-shadow: 0 0 20px #c77dff;
+    margin-bottom: 20px;
+}
+
+.message {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #f5eaff;
+    margin-bottom: 30px;
+}
+
+.heart {
+    color: #ffb6e6;
+    font-size: 30px;
+    margin: 15px 0;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+.birthday {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(43px, 8vw, 75px);
+    color: #f3caff;
+    text-shadow: 0 0 20px #d58cff;
+    margin: 20px 0 5px;
+}
+
+.subtitle {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    color: #e9baff;
+    margin-bottom: 35px;
+}
+
+.wishes {
+    max-width: 750px;
+    width: 100%;
+    font-family: 'Noto Sans Myanmar', 'Myanmar Text', 'Padauk', sans-serif;
+    font-size: 17px;
+    line-height: 2.2;
+    color: #fff0ff;
+    word-break: normal;
+}
+
+.wishes p {
+    margin-bottom: 25px;
+}
+
+.divider {
+    width: 80%;
+    max-width: 500px;
+    height: 1px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #e5b5ff,
+        transparent
+    );
+    margin: 25px 0;
+}
+
+.scroll {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 14px 30px;
+    color: #e5b5ff;
+    font-style: italic;
+    text-decoration: none;
+    border: 1px solid #d9aaff;
+    border-radius: 30px;
+    transition: 0.3s;
+    animation: float 2s infinite;
+}
+
+.scroll:hover {
+    background: #9d5acb;
+    color: white;
+    box-shadow: 0 0 20px #b66bff;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(8px);
+    }
+}
+
+footer {
+    margin-top: 35px;
+    font-size: 13px;
+    color: #bfa0d8;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <p class="intro">My Love,</p>
+
+    <h1 class="name">Eaint Mon Aung</h1>
+
+    <p class="message">
+        I prepared this for you because I love you to the bone,
+        My Love.
+    </p>
+
+    <div class="heart">♥</div>
+
+    <h2 class="birthday">
+        Happy 21st Birthday
+    </h2>
+
+    <p class="subtitle">
+        My Love For Eternity
+    </p>
+
+    <h2 class="name" style="font-size:45px;">
+        Eaint Mon Aung
+    </h2>
+
+    <div class="divider"></div>
+
+    <div class="wishes">
+
+        <p>
+            မွေးနေ့ကစပြီး ပျော်ရွှင်ရပါစေ။<br>
+            အစစအရာရာ အဆင်ပြေပါစေ။<br>
+            ပိုက်ဆံတွေလဲ ပိုဝင်ပါစေ။
+        </p>
+
+        <p>
+            မိဘတွေနဲ့ ပိုမိုခင်မင်ရင်းနှီးပါစေ။<br>
+            ပိုမိုကောင်းမွန်လာပြီး ရှိနေတဲ့၊
+            တွေ့ကြုံနေရတဲ့ အခက်အခဲတွေလဲ
+            အမြန်ဆုံးပြေလည်သွားပါစေလို့ ဆုတောင်းပါတယ်။
+        </p>
+
+        <p>
+            အခုကစပြီး ဘဝမှာ သာယာတဲ့ခရီးလမ်းကို
+            လျှောက်လှမ်းရပါစေ။
+        </p>
+
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="heart">♡</div>
+
+    <a href="page2.html" class="scroll">
+        Read My Letter ♥
+    </a>
+
+    <footer>
+        Made with love, just for you.
+    </footer>
+
+</div>
+
+</body>
+</html>

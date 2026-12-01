@@ -1,0 +1,203 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Please Come Back to Me</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #160821, #49205e, #180923);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    font-family: 'Playfair Display', serif;
+    padding: 20px;
+}
+
+.container {
+    max-width: 650px;
+    width: 100%;
+}
+
+.heart {
+    font-size: 65px;
+    color: #ffb5e8;
+    animation: beat 1.5s infinite;
+    margin-bottom: 25px;
+}
+
+@keyframes beat {
+    50% { transform: scale(1.2); }
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(48px, 9vw, 80px);
+    color: #edc0ff;
+    text-shadow: 0 0 20px #d58cff;
+    margin-bottom: 20px;
+}
+
+.message {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #f5e5ff;
+    margin-bottom: 35px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    min-height: 90px;
+}
+
+button {
+    border: none;
+    border-radius: 40px;
+    padding: 15px 40px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all .35s ease;
+}
+
+#yes {
+    background: #d58cff;
+    color: #2a103c;
+    box-shadow: 0 0 20px #c77dff;
+}
+
+#yes:hover {
+    transform: scale(1.1);
+}
+
+#no {
+    background: #ffffff;
+    color: #54276c;
+}
+
+#result {
+    display: none;
+    margin-top: 35px;
+    padding: 25px;
+    border: 1px solid #e5b5ff;
+    border-radius: 20px;
+    background: rgba(255,255,255,.08);
+    animation: appear 1s ease;
+}
+
+#result h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 48px;
+    color: #f2c6ff;
+    margin-bottom: 15px;
+}
+
+#result p {
+    line-height: 1.8;
+    color: #f8eaff;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="heart">♥</div>
+
+    <h1>Please Love, Come Back to Me</h1>
+
+    <p class="message">
+        I know I made mistakes, and I am truly sorry.
+        I still love you, and I hope someday
+        we can make beautiful memories together again.
+        <br><br>
+        
+    </p>
+
+    <div class="buttons" id="buttons">
+
+        <button id="yes" onclick="chooseYes()">
+            YES ♥
+        </button>
+
+        <button id="no" onclick="chooseNo()">
+            NO
+        </button>
+
+    </div>
+
+    <div id="result">
+        <h2>Thank You, My Love</h2>
+
+        <p>
+            I know that choosing to try again
+            takes time and trust.
+            I want to show you through my actions
+            that I can become better.
+            <br><br>
+            Thank you for hearing my heart.
+        </p>
+
+        <div class="heart">♡</div>
+    </div>
+
+</div>
+
+<script>
+
+let yesSize = 1;
+
+function chooseNo() {
+
+    const noButton = document.getElementById("no");
+    const yesButton = document.getElementById("yes");
+
+    noButton.style.display = "none";
+
+    yesSize += 0.5;
+
+    yesButton.style.transform = `scale(${yesSize})`;
+}
+
+function chooseYes() {
+
+    document.getElementById("buttons").style.display = "none";
+
+    document.getElementById("result").style.display = "block";
+
+}
+
+</script>
+
+</body>
+</html>
