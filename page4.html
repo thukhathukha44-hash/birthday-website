@@ -26,6 +26,7 @@ body {
     color: white;
     font-family: 'Playfair Display', serif;
     padding: 20px;
+    overflow: hidden;
 }
 
 .container {
@@ -66,6 +67,7 @@ h1 {
     gap: 20px;
     flex-wrap: wrap;
     min-height: 100px;
+    position: relative;
 }
 
 button {
@@ -74,23 +76,25 @@ button {
     padding: 15px 40px;
     font-size: 20px;
     cursor: pointer;
-    transition: all .35s ease;
 }
 
 #yes {
+    position: relative;
+    z-index: 3;
     background: #d58cff;
     color: #2a103c;
     box-shadow: 0 0 20px #c77dff;
+    transform: scale(1);
+    transition: transform .35s ease;
     transform-origin: center;
 }
 
 #no {
+    position: relative;
+    z-index: 2;
     background: #ffffff;
     color: #54276c;
-}
-
-#no:hover {
-    transform: scale(1.05);
+    transition: opacity .3s ease;
 }
 
 #result {
@@ -113,13 +117,6 @@ button {
 #result p {
     line-height: 1.8;
     color: #f8eaff;
-}
-
-#noResult {
-    display: none;
-    margin-top: 25px;
-    color: #f5d8ff;
-    line-height: 1.7;
 }
 
 @keyframes appear {
@@ -161,11 +158,6 @@ button {
 
     </div>
 
-    <p id="noResult">
-        I understand. Take your time.
-        Your feelings matter to me too.
-    </p>
-
     <div id="result">
         <h2>Thank You, My Love</h2>
 
@@ -191,19 +183,16 @@ function chooseNo() {
 
     const yesButton = document.getElementById("yes");
 
-    // YES grows with every NO click
-    yesSize = Math.min(yesSize + 0.2, 2);
+    // Grow YES every time NO is clicked
+    yesSize += 0.6;
 
     yesButton.style.transform = `scale(${yesSize})`;
 
-    document.getElementById("noResult").style.display = "block";
 }
 
 function chooseYes() {
 
     document.getElementById("buttons").style.display = "none";
-
-    document.getElementById("noResult").style.display = "none";
 
     document.getElementById("result").style.display = "block";
 
