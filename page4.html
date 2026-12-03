@@ -68,6 +68,7 @@ h1 {
     flex-wrap: wrap;
     min-height: 100px;
     position: relative;
+    overflow: visible;
 }
 
 button {
@@ -85,8 +86,9 @@ button {
     color: #2a103c;
     box-shadow: 0 0 20px #c77dff;
     transform: scale(1);
-    transition: transform .35s ease;
+    transition: transform .4s ease;
     transform-origin: center;
+    white-space: nowrap;
 }
 
 #no {
@@ -178,16 +180,40 @@ button {
 <script>
 
 let yesSize = 1;
+let noClicks = 0;
 
 function chooseNo() {
 
     const yesButton = document.getElementById("yes");
+    const noButton = document.getElementById("no");
 
-    // Grow YES every time NO is clicked
-    yesSize += 0.6;
+    noClicks++;
+
+    // YES grows dramatically with every NO click
+    yesSize *= 1.8;
 
     yesButton.style.transform = `scale(${yesSize})`;
 
+    // YES grows over NO and makes it unclickable
+    if (noClicks >= 3) {
+        noButton.style.opacity = "0";
+        noButton.style.pointerEvents = "none";
+    }
+
+    // YES takes over the entire screen
+    if (noClicks >= 5) {
+
+        yesButton.style.position = "fixed";
+        yesButton.style.left = "50%";
+        yesButton.style.top = "50%";
+        yesButton.style.width = "100vw";
+        yesButton.style.height = "100vh";
+        yesButton.style.borderRadius = "0";
+        yesButton.style.transform = "translate(-50%, -50%)";
+        yesButton.style.zIndex = "9999";
+        yesButton.style.fontSize = "45px";
+
+    }
 }
 
 function chooseYes() {
