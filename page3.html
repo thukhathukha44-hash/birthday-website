@@ -1,13 +1,13 @@
-﻿
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="my">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Please Come Back to Me</title>
+<title>My Dearest Eaint</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Noto+Sans+Myanmar:wght@400;500;600&family=Playfair+Display&display=swap" rel="stylesheet">
 
 <style>
 * {
@@ -18,113 +18,104 @@
 
 body {
     min-height: 100vh;
-    background: linear-gradient(135deg, #160821, #49205e, #180923);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    color: white;
-    font-family: 'Playfair Display', serif;
-    padding: 20px;
+    background: linear-gradient(135deg, #160821, #482052, #1b0b29);
+    color: #fff0fb;
+    font-family: 'Noto Sans Myanmar', sans-serif;
+    padding: 35px 16px;
 }
 
 .container {
-    max-width: 650px;
-    width: 100%;
+    max-width: 700px;
+    margin: auto;
 }
 
 .heart {
-    font-size: 65px;
+    text-align: center;
     color: #ffb5e8;
+    font-size: 45px;
     animation: beat 1.5s infinite;
-    margin-bottom: 25px;
+    margin-bottom: 15px;
 }
 
 @keyframes beat {
-    50% { transform: scale(1.2); }
+    50% { transform: scale(1.18); }
 }
 
 h1 {
     font-family: 'Great Vibes', cursive;
-    font-size: clamp(48px, 9vw, 80px);
+    font-size: clamp(48px, 10vw, 75px);
+    text-align: center;
     color: #edc0ff;
     text-shadow: 0 0 20px #d58cff;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
 }
 
-.message {
-    font-size: 17px;
-    line-height: 1.8;
-    color: #f5e5ff;
-    margin-bottom: 35px;
+.subtitle {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    color: #e8c7f5;
+    font-size: 15px;
+    margin-bottom: 30px;
 }
 
-.buttons {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-    flex-wrap: wrap;
-    min-height: 90px;
+.letter {
+    background: rgba(255,255,255,0.075);
+    border: 1px solid rgba(237,192,255,0.4);
+    border-radius: 22px;
+    padding: 25px 20px;
+    box-shadow: 0 0 30px rgba(213,140,255,0.12);
 }
 
-button {
+.letter p {
+    font-size: 15px;
+    line-height: 2.1;
+    margin-bottom: 23px;
+    color: #fff0fb;
+    overflow-wrap: break-word;
+}
+
+.signature {
+    text-align: right;
+    color: #edc0ff;
+    font-size: 19px;
+    font-weight: 600;
+    margin-top: 30px;
+}
+
+.divider {
+    width: 65px;
+    height: 2px;
+    background: #d58cff;
+    margin: 28px auto;
+    border-radius: 10px;
+}
+
+.continue {
+    display: block;
+    margin: 35px auto 15px;
+    padding: 15px 30px;
     border: none;
     border-radius: 40px;
-    padding: 15px 40px;
-    font-size: 20px;
+    background: linear-gradient(135deg, #edb5ff, #c77dff);
+    color: #29113a;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: 'Noto Sans Myanmar', sans-serif;
+    box-shadow: 0 0 20px rgba(213,140,255,0.5);
     cursor: pointer;
-    transition: all .35s ease;
+    transition: .3s;
 }
 
-#yes {
-    background: #d58cff;
-    color: #2a103c;
-    box-shadow: 0 0 20px #c77dff;
+.continue:hover {
+    transform: scale(1.06);
 }
 
-#yes:hover {
-    transform: scale(1.1);
+.footer {
+    text-align: center;
+    color: #d9b6e8;
+    font-size: 13px;
+    margin-top: 20px;
 }
-
-#no {
-    background: #ffffff;
-    color: #54276c;
-}
-
-#result {
-    display: none;
-    margin-top: 35px;
-    padding: 25px;
-    border: 1px solid #e5b5ff;
-    border-radius: 20px;
-    background: rgba(255,255,255,.08);
-    animation: appear 1s ease;
-}
-
-#result h2 {
-    font-family: 'Great Vibes', cursive;
-    font-size: 48px;
-    color: #f2c6ff;
-    margin-bottom: 15px;
-}
-
-#result p {
-    line-height: 1.8;
-    color: #f8eaff;
-}
-
-@keyframes appear {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
 </style>
 </head>
 
@@ -134,70 +125,105 @@ button {
 
     <div class="heart">♥</div>
 
-    <h1>Please Love, Come Back to Me</h1>
+    <h1>My Dearest Love</h1>
 
-    <p class="message">
-        I know I made mistakes, and I am truly sorry.
-        I still love you, and I hope someday
-        we can make beautiful memories together again.
-        <br><br>
-        
-    </p>
+    <p class="subtitle">A letter written from my heart</p>
 
-    <div class="buttons" id="buttons">
-
-        <button id="yes" onclick="chooseYes()">
-            YES ♥
-        </button>
-
-        <button id="no" onclick="chooseNo()">
-            NO
-        </button>
-
-    </div>
-
-    <div id="result">
-        <h2>Thank You, My Love</h2>
+    <div class="letter">
 
         <p>
-            I know that choosing to try again
-            takes time and trust.
-            I want to show you through my actions
-            that I can become better.
-            <br><br>
-            Thank you for hearing my heart.
+        မမ အိမ့်မွန်အောင်<br>
+        မမ ကိုအရမ်းးချစ်တယ် မမ<br>
+        မမ ရဲ့လက်ကိုဘဝဆက်တိုင်းကိုင်ဆွဲသွားချင်တယ်
         </p>
 
-        <div class="heart">♡</div>
+        <p>
+        ဒီဘဝတင်မဟုတ်ပါဘူး<br>
+        နောင်ဘဝဆက်တိုင်းဆက်တိုင်း မမ နဲ့ပဲ အချိန်ကုန်ဆုံးချင်တာပါ မမ ။<br>
+        ငြီးငြူမယ်ဆိုတာမရှိပါဘူး<br>
+        မမ နဲ့အတူတူ ရှိရင် အတူတူနေပြီး မရှိတဲ့အခါကျ မောင်ပိုကြိုးစားပြီး မမ ကိုကောင်းကောင်းထားပါ့မယ် မမ။
+        </p>
+
+        <p>
+        မောင့်အချစ်ရဆုံးမိန်းကလေး မောင့်ရဲ့အရာရာ<br>
+        မောင့်ရဲ့ကမ္ဘာကြီးပါ ။
+        </p>
+
+        <p>
+        မ ကိုသက်ဆုံးတိုင်ချစ်သွားမယ်<br>
+        မ ကိုအမြဲချစ်သွားမယ်<br>
+        မ နဲ့နေရတဲ့စက္ကန့်တိုင်း အချိန်တိုင်းက မောင့်အတွက်တန်ဖိုးရှိလှလွန်းပါတယ် မမ။<br>
+        မမ ကိုအရမ်းးချစ်တယ် မမ။
+        </p>
+
+        <p>
+        ‌မမ အပေါ်မှားခဲ့တာတွေကိုလဲ မမ က အကြီးမို့ဦးချတောင်းပန်လို့ရပါတယ် မမ
+        </p>
+
+        <p>
+        မမ ကိုအရမ်းးချစ်တယ်နော် မမ<br>
+        မမ ကိုပျော်အောင်ထားပြီး အခက်အခဲတွေမရှိဘဲ ပြုံးပျော်ရွှင်ပြီး ဘဝ ခရီးကိုသာသာယာယာလျှောက်လှမ်းနိုင်အောင်လဲကြိုးစားနေပါတယ်မမ။
+        </p>
+
+        <p>
+        မမ ကိုအရမ်းးချစ်တယ် မမ<br>
+        မမ မျက်နှာတစ်ကမ္ဘာ<br>
+        မိန်းမစိတ်ချမ်းသာရင် ယောကျာ်းစိတ်ချမ်းသာပြီး<br>
+        စီးပွားရှင်တဲ့ယောကျာ်းမျိုးပါ မမ။
+        </p>
+
+        <p>
+        မမ ကိုအမြဲပျော်အောင်လဲထားပါ့မယ် မမ
+        </p>
+
+        <p>
+        မမ ကိုအမြဲပိုချစ်ပေးမယ်<br>
+        ဂရုပိုစိုက်မယ်<br>
+        ပိုတန်ဖိုးထားပါ့မယ် မမ
+        </p>
+
+        <div class="divider"></div>
+
+        <p>
+        အိမ့်မွန်အောင်
+        </p>
+
+        <p>
+        အိမ့်ဆိုတဲ့ အိမ်လေးကို မောင်က တူတူတည်ဆောင်ပြီး<br>
+        ဘေးအန္တရာယ်တွေကနေ မမ ကိုကာကွယ်ပေးပါ့မယ်<br>
+        အိမ့်ဆိုနဲ့နာမည်လေးက ကျက်သရေအဖြာဖြာနဲ့ ခေါ်လို့ကြားလို့ကောင်းတဲ့နာမည်လေးပါ
+        </p>
+
+        <p>
+        မွန်ဆိုတဲ့နာမည်လေးကကျ<br>
+        မွန်မြတ်တဲ့စိတ်ထား မွန်မြတ်တဲ့သီလ မွန်မြတ်တဲ့ မိန်းမပျိုလေးဆိုတဲ့အရာကိုဖော်ဆောင်လို့ မောင်က ပိုပြီးတန်ဖိုးထားပြီး တယုတယနဲ့ ယုယုယယလေးဆက်ဆံပါ့မယ်
+        </p>
+
+        <p>
+        အောင်ဆိုတဲ့အရာကတော့<br>
+        အရာရာကိုအောင်နိုင်တယ်ဆိုပြီး အဓိပ္ပာယ်သက်ရောက်လို့ မောင့်အပေါ်ကိုလဲ မမ ကနိုင်ပြီးသားပါ<br>
+        မမ က အရာရာ‌တိုင်း‌ကိုအောင်နိုင်သူမို့ မောင်လဲကြောက်ရွံ့ရိုသေပြီးလေးစားချစ်မြတ်နိုးပါတယ် မမ
+        </p>
+
+        <p>
+        ကောင်းမွန်တဲ့ မင်္ဂလာအဓိပ္ပာယ်တွေနဲ့ပြည့်စုံနေတဲ့ အိမ့်မွန်အောင်လေးကို ချမ်းသာသုခဆိုတဲ့ အဓိပ္ပာယ်ရတဲ့ သုခလေးနဲ့ပေါင်းဖက်ခွင့်ပြုပေးပါနော် မမ
+        </p>
+
+        <div class="divider"></div>
+
+        <div class="signature">
+            With all my love ♥
+        </div>
+
     </div>
 
+    <button class="continue" onclick="window.location.href='page4.html'">
+        Read the Next Letter ♥
+    </button>
+
+    <p class="footer">Made with love, just for you.</p>
+
 </div>
-
-<script>
-
-let yesSize = 1;
-
-function chooseNo() {
-
-    const noButton = document.getElementById("no");
-    const yesButton = document.getElementById("yes");
-
-    noButton.style.display = "none";
-
-    yesSize += 0.5;
-
-    yesButton.style.transform = `scale(${yesSize})`;
-}
-
-function chooseYes() {
-
-    document.getElementById("buttons").style.display = "none";
-
-    document.getElementById("result").style.display = "block";
-
-}
-
-</script>
 
 </body>
 </html>
